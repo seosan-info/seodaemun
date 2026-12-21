@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://seosan-info.github.io/seoul-seodaemun/sitemap.xml
+Sitemap: https://seosan-info.github.io/seodaemun/sitemap.xml
